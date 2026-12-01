@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: sron
+Version: 0.4.0
+Summary: Colormap utility
+Author: Olivier van der Toorn
+Author-email: oliviervdtoorn@gmail.com
+Requires-Dist: matplotlib
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary

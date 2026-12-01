@@ -1,0 +1,8 @@
+setup.py
+sron/__init__.py
+sron/sron.py
+sron.egg-info/PKG-INFO
+sron.egg-info/SOURCES.txt
+sron.egg-info/dependency_links.txt
+sron.egg-info/requires.txt
+sron.egg-info/top_level.txt
